@@ -19,6 +19,7 @@ def eight():
 turtle.speed(0)
 turtle.shape("turtle")
 
+
 for _ in range(3):
 	eight()
 	turtle.left(60)
