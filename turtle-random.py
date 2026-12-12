@@ -1,4 +1,4 @@
-mport turtle
+import turtle
 from random import randint
 
 turtle.shape("turtle")
